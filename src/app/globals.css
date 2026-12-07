@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+  background: radial-gradient(circle at top center, #0f253d 0%, #08121e 55%, #050b14 100%);
+  background-attachment: fixed;
+}
+
+/* Smooth iOS momentum scrolling */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
